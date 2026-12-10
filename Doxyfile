@@ -1,0 +1,12 @@
+PROJECT_NAME     = "get_next_line"
+PROJECT_BRIEF    = "Read a file descriptor one line at a time (42 project)"
+INPUT            = .
+RECURSIVE        = YES
+FILE_PATTERNS    = *.c *.h *.md
+EXCLUDE          = docs main.c
+OUTPUT_DIRECTORY = docs
+USE_MDFILE_AS_MAINPAGE = README.md
+GENERATE_LATEX   = NO
+EXTRACT_ALL      = YES
+EXTRACT_STATIC   = YES
+QUIET            = YES
