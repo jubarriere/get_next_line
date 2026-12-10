@@ -36,8 +36,8 @@ char	*ft_free_all(char *s1, char *s2)
 }
 
 /**
- * @brief Read from fd and append to save until save holds a separator
- *        or the end of the file is reached.
+ * @brief Read the file piece by piece and add each piece to save,
+ *        until save contains a full line or the file is finished.
  *
  * Reads BUFFER_SIZE bytes at a time. Stops as soon as a full line is
  * available, so the whole file is never read at once.
